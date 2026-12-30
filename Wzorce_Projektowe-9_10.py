@@ -173,7 +173,7 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
- '''
+
 
 # Zadanie 3
 
@@ -201,4 +201,4 @@ if __name__ == "__main__":
     print("s1.value:", s1.value)
     print("s2.value:", s2.value)
 
-  
+ '''
