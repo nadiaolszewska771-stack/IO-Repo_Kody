@@ -1,5 +1,8 @@
 import time
-'''
+import threading
+from abc import ABC, abstractmethod
+
+
 # Zadanie 1 - Lab 9
 class Magazyn:
     def __init__(self, pojemnosc: int):
@@ -98,10 +101,8 @@ def testuj_kombinacje() -> None:
 if __name__ == "__main__":
     testuj_kombinacje()
 
- 
+'''
 # Zadanie 2 - Lab 10 
-from abc import ABC, abstractmethod
-
 
 class Component(ABC):
     @abstractmethod
@@ -175,8 +176,6 @@ if __name__ == "__main__":
  '''
 
 # Zadanie 3
-
-import threading
 
 class Singleton:
     _instance: "Singleton | None" = None
